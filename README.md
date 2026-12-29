@@ -7,7 +7,17 @@ crops each photo to the disk, and saves numbered JPEGs.
 
 The setup: the iPhone on one phone stand, the disk on another, white card behind the disk and a light above it.
 
-Build with `./build.sh`, then open `PhotoDisks.app`. Needs macOS 14 and Swift 5.9 or later.
+## Install
+
+Download the zip from [Releases](https://github.com/tlindner/PhotoDisks/releases), unzip it and open `PhotoDisks.app`.
+Needs macOS 14 or later, on Apple silicon or Intel.
+
+The app is not notarized by Apple, so macOS blocks it the first time. Try to open it once, then go to
+System Settings > Privacy & Security and click Open Anyway.
+
+To build it yourself, run `./build.sh` (needs Swift 5.9 or later). `./release.sh` makes the zip.
+
+## Use
 
 | Key | Action |
 | --- | --- |

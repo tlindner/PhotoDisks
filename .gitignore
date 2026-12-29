@@ -1,3 +1,4 @@
 .build/
 PhotoDisks.app/
 .DS_Store
+dist/
